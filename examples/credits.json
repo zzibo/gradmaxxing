@@ -1,0 +1,12 @@
+{
+  "transcript": [
+    {"key": "CORE-A", "status": "passed", "units": 4},
+    {"key": "PLACEMENT-B", "status": "transfer", "units": 8},
+    {"key": "NEXT-C", "status": "planned", "units": 4}
+  ],
+  "audit": [
+    {"key": "CORE-A", "parts": {"core": 4}},
+    {"key": "PLACEMENT-B", "parts": {"programme": 4, "electives": 4}}
+  ],
+  "audit_total": 12
+}

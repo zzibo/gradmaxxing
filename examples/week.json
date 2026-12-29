@@ -1,0 +1,13 @@
+{
+  "term": 2,
+  "counts": {"transferMinutes": 20},
+  "courses": [{
+    "code": "TEST",
+    "lessons": [
+      {"day": "Tue", "type": "LEC", "group": "1", "start": 600, "end": 660, "venue": "A"},
+      {"day": "Tue", "type": "TUT", "group": "01", "start": 660, "end": 720, "venue": "B"},
+      {"day": "Tue", "type": "TUT", "group": "02", "start": 720, "end": 780, "venue": "B"},
+      {"day": "Wed", "type": "TUT", "group": "03", "start": 720, "end": 780, "venue": "B"}
+    ]
+  }]
+}
