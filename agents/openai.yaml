@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gradmaxxing"
+  short_description: "Plan NUS graduation and build a clash-free NUSMods week"
+  default_prompt: "Use $gradmaxxing to check my NUS graduation requirements, compare feasible course plans and show my timetable."
