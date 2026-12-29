@@ -24,3 +24,4 @@ output/
 # Only the generated fictional dashboard and its preview belong in docs.
 !docs/demo.html
 !docs/dashboard.png
+!docs/index.html

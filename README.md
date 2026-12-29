@@ -4,13 +4,13 @@
 
 Gradmaxxing is a skill for Codex, Claude Code and Gemini CLI. Give it your degree requirements and priorities. Get one interactive report with course choices, alternative timetables, campus directions and a breakdown of what’s left to graduate.
 
-[**Download the interactive demo**](https://github.com/zzibo/gradmaxxing/raw/refs/heads/main/docs/demo.html) · [Install](#install) · [Read the skill](SKILL.md)
+[**Open the interactive demo**](https://zzibo.github.io/gradmaxxing/demo.html) · [Install](#install) · [Read the skill](SKILL.md)
 
-[![Fictional dashboard with Monday and Friday classes, a campus map and an exam panel](docs/dashboard.png)](https://github.com/zzibo/gradmaxxing/raw/refs/heads/main/docs/demo.html)
+[![Fictional dashboard with Monday and Friday classes, a campus map and an exam panel](docs/dashboard.png)](https://zzibo.github.io/gradmaxxing/demo.html)
 
 ## What if your first choice fills up?
 
-Save the [demo HTML](https://github.com/zzibo/gradmaxxing/raw/refs/heads/main/docs/demo.html) and open it in a browser. No sign-in or installation required. All courses, times, room pins and credit totals in the demo are fictional.
+Open the [live dashboard](https://zzibo.github.io/gradmaxxing/demo.html) in your browser. No sign-in or installation required. All courses, times, room pins and credit totals in the demo are fictional.
 
 1. **Select a class.** The map highlights its room. The panel below shows its time, prerequisites and exam.
 2. **Open Compare.** Expand *First choice full?* and exclude the first tutorial. The two-day week disappears.
