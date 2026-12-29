@@ -20,3 +20,7 @@ output/
 *.gif
 *.zip
 *.eml
+
+# Only the generated fictional dashboard and its preview belong in docs.
+!docs/demo.html
+!docs/dashboard.png
